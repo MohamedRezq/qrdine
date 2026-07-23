@@ -51,8 +51,7 @@ Thumbs.db
 *.log
 celerybeat-schedule
 celerybeat.pid
-qrdine-mrezq/
+# Project-specific (non-code)
 docs/
 _task-system/
 .claude/
-qrdine-mrezq-repo/
