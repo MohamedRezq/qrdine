@@ -1,0 +1,57 @@
+# Secrets & local config
+.env
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+*credentials*
+service-account*.json
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+*.egg-info/
+tsconfig.tsbuildinfo
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Turbo
+.turbo/
+
+# Vercel
+.vercel/
+
+# Testing
+playwright-report/
+test-results/
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+
+# Logs
+*.log
+celerybeat-schedule
+celerybeat.pid
+qrdine-mrezq/
+docs/
+_task-system/
+.claude/

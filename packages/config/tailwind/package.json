@@ -1,0 +1,10 @@
+{
+  "name": "@qrdine/config-tailwind",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./preset.ts",
+  "types": "./preset.ts",
+  "exports": {
+    ".": "./preset.ts"
+  }
+}
